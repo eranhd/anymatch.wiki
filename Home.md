@@ -1,4 +1,4 @@
 Welcome to the anymatch wiki!
 
-## Contents
+## Wiki Contents
 * [Project Calendar](Calendar)
