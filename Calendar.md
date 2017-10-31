@@ -1,6 +1,6 @@
 # Calendar
 
-*[October](Calendar/#october)
+* [October](#october)
 
 ## dates and description
 
