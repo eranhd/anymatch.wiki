@@ -1,5 +1,10 @@
 # Calendar
 
+*[October](Calendar/#october)
+
 ## dates and description
+
+### October
 * **_22/10/17_** - start project, open github repository and wiki, start working on algorithm.
-* **_26/10/17_** - create UML diagrams for models
+* **_26/10/17_** - create UML diagrams for models (Student, Classroom, School etc.)
+* **_30/10/17_** - meeting with DR Shimrit and discuss about algorithm, together we were thought about improve the algorithm, finally we were design a new algorithm and I was summary the meeting.
