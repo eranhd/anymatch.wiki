@@ -21,6 +21,7 @@
 
 ### November
 * **_2/11/17_** - write algorithm introduction 
+* **_13/11/17_** -meeting with DR Shimrit and discuss about algorithm. also I present "Izunit" and we thought how to become more efficiency
 ### December
 
 ### January
