@@ -22,8 +22,13 @@
 ### November
 * **_2/11/17_** - write algorithm introduction 
 * **_13/11/17_** -meeting with DR Shimrit and discuss about algorithm. also I present "Izunit" and we thought how to become more efficiency
+* **_20/11/17_** -create server includes controllers, services and routing. connect to front end by send index.html file. connect to db ~  mongodb
+* **_25/11/17_** -create client side with angular 5, build login page, admin module and student module
 ### December
-
+* **_5/12/17_** -add to client side the following functions: <br>`1. create new school.` <br>`2. create layer and adding students to this layer.` <br>`3. add students from xls file.` <br>`4. any student can login after admin add hem, and choose student he/she want to be with.` <br>`5. admin can click on "match" button and  then return student by layer and classrooms.`
+<br> `6. admin can save the match `
+* **_15/12/17_** -start design the client side. add nav service, and auto login
+* **_18/12/17_** -meeting with DR Shimrit and discuss about algorithm. also I present prototype
 ### January
 
 ### February
