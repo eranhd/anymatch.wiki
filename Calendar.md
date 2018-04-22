@@ -37,6 +37,7 @@
 ### March
 
 ### April
+* **_15/4/2018_** use fxFlexLayout for responsive appand update layout pages
 * **_22/4/2018_** create api wiki page
 
 ### May
