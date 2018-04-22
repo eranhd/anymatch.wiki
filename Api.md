@@ -9,6 +9,12 @@
 
 
 ## User
+* post `user/all/` get auth user and return relevant users. If the user is admin return all users with same schoolId. If the user is Student return all users with same layerId. If the user not auth retun `{ success: false, message: "auth flase" }`
+* post `user/update/` get user and user to update. The function update the user. if faild return `{ success: false, message: "Failed to update user. Error: ${err}" }`
+* post `user/changePassword/` get new password and old password, the function verify old user and update to new password (encrypt password).
+* post `user/create/` create new user with `student` permission.
+* post `user/upload/` get xls file with users and create for all user in xls user in the system.
+* post `user/addOperation/` add last opertion for user
 ## Layer
 ## Messages
 ## Graph
