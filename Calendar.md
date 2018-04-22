@@ -30,12 +30,14 @@
 * **_15/12/17_** -start design the client side. add nav service, and auto login
 * **_18/12/17_** -meeting with DR Shimrit and discuss about algorithm. also I present prototype
 ### January
+* **_1/1/2018_** work on alpha report
 
 ### February
 
 ### March
 
 ### April
+* **_22/4/2018_** create api wiki page
 
 ### May
 
