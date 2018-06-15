@@ -35,7 +35,3 @@ create new swap request for this layer.
 ### post `layer/swap_response`
 response for exist swap request
 
-## Messages
-## Graph
-## Feedback
-## School
